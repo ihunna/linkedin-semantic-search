@@ -1,0 +1,14 @@
+*.context.md
+*.env
+*.log
+*.tmp
+*.tsbuildinfo
+.env
+.vscode/
+.DS_Store
+node_modules/
+dist/
+coverage/
+build/
+backend/__pycache__/
+backend/venv
